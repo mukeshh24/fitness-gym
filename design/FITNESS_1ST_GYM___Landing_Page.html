@@ -1,0 +1,1426 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITNESS 1ST GYM — Airoli, Navi Mumbai | Build Your Strongest Version</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="91db25f23981f111===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#080808',
+        'charcoal': '#121212',
+        'surface-elevated': '#1C1B1B',
+        'electric-lime': '#C6FF00',
+        'electric-lime-hover': '#BEF500',
+        'pure-white': '#FFFFFF',
+        'muted-gray': '#A3A3A3',
+        'subtle-border': '#262626',
+        'primary': '#C6FF00',
+        'on-primary': '#151F00',
+        'secondary': '#1C1B1B',
+        'on-secondary': '#FFFFFF',
+        'surface': '#121212',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#1C1B1B',
+        'on-surface-variant': '#A3A3A3',
+        'outline': '#313030',
+        'success': '#C6FF00',
+        'warning': '#FFB800',
+        'error': '#FF5449',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-2px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '500ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/framer-motion@11.15.0/dist/framer-motion.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; background-color: #080808; color: #FFFFFF; }
+    body { background-color: #080808; color: #FFFFFF; margin: 0; overflow-x: hidden; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-deep-black text-pure-white antialiased selection:bg-primary selection:text-on-primary">
+  <div id="root"></div>
+
+  <script type="text/babel" data-stitch-original-script="5efc98b22fb8d1f9===../../images/hero_gym.jpg|||8880f18bc06cb894===../../images/gallery_dumbbells.jpg|||f14edadf5192a4ca===../../images/gallery_strength.jpg|||ebfdb14e065e464f===../../images/gallery_cardio.jpg|||1e229752e073cef2===../../images/gallery_turf.jpg|||d2d9942c405d9810===../../images/about_gym.jpg|||5efc98b22fb8d1f9===../../images/hero_gym.jpg|||d2d9942c405d9810===../../images/about_gym.jpg|||32a2e8f45fb24191===../../images/why_choose_us.jpg">
+    const { useState, useEffect, useRef } = React;
+    const MotionLib = window.Motion || {};
+    const motion = MotionLib.motion || new Proxy({}, {
+      get: (_, tag) => (props) => React.createElement(tag, props)
+    });
+    const AnimatePresence = MotionLib.AnimatePresence || (({ children }) => children);
+    const MotionConfig = MotionLib.MotionConfig || (({ children }) => children);
+
+    const EASE_ATHLETIC = [0.22, 1, 0.36, 1];
+    const PHONE_TEL = "tel:+918082042755";
+    const PHONE_DISPLAY = "080820 42755";
+    const WHATSAPP_BASE = "https://wa.me/918082042755";
+    const DEFAULT_WA_MSG = encodeURIComponent(
+      "Hello FITNESS 1ST GYM! I am interested in joining your gym. Could you please share your membership plans and details?"
+    );
+    const MAPS_DIRECTIONS_URL =
+      "https://www.google.com/maps/search/?api=1&query=FITNESS+1ST+GYM+Yashodeep+Heights+Sector+29C+Airoli+Navi+Mumbai+400701";
+
+    function LucideIcon({ name, className = "w-5 h-5" }) {
+      const ref = useRef(null);
+      useEffect(() => {
+        if (window.lucide && ref.current) {
+          ref.current.innerHTML = `<i data-lucide="${name}" class="${className}" aria-hidden="true"></i>`;
+          window.lucide.createIcons({ nodes: [ref.current] });
+        }
+      }, [name, className]);
+      return <span ref={ref} className="inline-flex items-center justify-center shrink-0" aria-hidden="true" />;
+    }
+
+    function AnimatedCounter({ target, decimals = 0, suffix = "" }) {
+      const [count, setCount] = useState(target);
+      const ref = useRef(null);
+      const hasAnimated = useRef(false);
+
+      useEffect(() => {
+        const el = ref.current;
+        if (!el) return;
+        const observer = new IntersectionObserver(
+          ([entry]) => {
+            if (entry.isIntersecting && !hasAnimated.current) {
+              hasAnimated.current = true;
+              const duration = 1200;
+              const start = performance.now();
+              const step = (now) => {
+                const progress = Math.min((now - start) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                setCount(target * eased);
+                if (progress < 1) requestAnimationFrame(step);
+                else setCount(target);
+              };
+              requestAnimationFrame(step);
+            }
+          },
+          { threshold: 0.3 }
+        );
+        observer.observe(el);
+        return () => observer.disconnect();
+      }, [target]);
+
+      return (
+        <span ref={ref} className="tabular-nums">
+          {decimals > 0 ? count.toFixed(decimals) : Math.round(count)}
+          {suffix}
+        </span>
+      );
+    }
+
+    const NAV_LINKS = [
+      { label: "About", href: "#about" },
+      { label: "Facilities", href: "#facilities" },
+      { label: "Gallery", href: "#gallery" },
+      { label: "Membership", href: "#membership" },
+      { label: "Reviews", href: "#reviews" },
+      { label: "Location", href: "#location" },
+    ];
+
+    const FACILITIES = [
+      {
+        icon: "dumbbell",
+        title: "MODERN EQUIPMENT",
+        description: "Modern workout equipment for different fitness goals.",
+        tag: "Strength & Conditioning",
+      },
+      {
+        icon: "user-check",
+        title: "PROFESSIONAL TRAINERS",
+        description: "Get guidance and support from professional trainers.",
+        tag: "Expert Coaching",
+      },
+      {
+        icon: "maximize-2",
+        title: "SPACIOUS WORKOUT AREA",
+        description: "A comfortable and spacious workout environment.",
+        tag: "Open Floor",
+      },
+      {
+        icon: "flame",
+        title: "WEIGHT LOSS SUPPORT",
+        description: "Work towards your weight-loss and fitness goals.",
+        tag: "Goal-Focused",
+      },
+      {
+        icon: "sparkles",
+        title: "HYGIENIC ENVIRONMENT",
+        description: "A clean and comfortable place to work out.",
+        tag: "Sanitized Daily",
+      },
+      {
+        icon: "car",
+        title: "FREE PARKING",
+        description: "Convenient parking facilities for gym members.",
+        tag: "Member Access",
+      },
+    ];
+
+    const GALLERY_ITEMS = [
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrCXfY46XQp9pZmCdG5FH48qpH-bp5PoDc41isMo38LOSeu19subpRpYZJi69PQmTn4D-VKzcIGZ_H_fWVU4KAT9iY43mBBzAeLC2NiOz6AkPrPWNYQx0pTQcX8LcszzVsVBslXPeyAXxbYEOCDyXYnl-kcj7jtzyDOf5VcolG0IKtZVb0vPok4BT7z_-MWitAqHbn9LC22B4UXRRCTbjSEbVjkVPLcl-JU9TKjVDL2pPQY",
+        title: "Main Strength Floor",
+        category: "Gym Interior",
+        span: "md:col-span-2 md:row-span-2",
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrAiyMdmOHZDCGnbDmBxG_8_TNd5Mnro8q21xI1kdeT6hFHbqcDiboNqZQK4g5-96m-Z_2n9SM_xwSITbR8XsqiLInhZh2WAIWEYwYJY4o-f3GGvSQNXXUrbdplW9uf3inKMHRlRwELz9dgv_NnuRNwoyHueqgjxUJki_sLru-5A6PO6O4GD6LOwLSnGPYKuFeohtdlSQYefQiMHdifPlYGID36xiFxY6UJi0PVCsQvdijq7la_PWNtYCWQq",
+        title: "Free Weights & Dumbbells",
+        category: "Dumbbells & Weights",
+        span: "md:col-span-1 md:row-span-2",
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrCUr-PycefONyCbnCZfAYPMstcHRPlo8Ih-YHQw9C0elLX8QFj7WSav0Gu_PlmCsJA-F_7rWjB0QWj4IW_W15qvxMPjzjn0dP1FrfYskp9MJjxEZ7UTzt583jy2TNHY5Liy4E9UjRe15wWLOza1F3IMwmoq9FMD0EqNjZDQ1UGV6b2MttszmKmsoJZ_hpyT0nCXnHEvthVxQL3xFBVHDahLX_WohHAs3l51GADYIwsr4cAfAC9YiDR0wb8",
+        title: "Olympic Lifting Zone",
+        category: "Strength Training",
+        span: "md:col-span-1 md:row-span-1",
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrC-olRp9Bv47VGTSm3wh4vnSnhJRpDRK7MBbmy77YlJdfCwokybfHBLJjTLtTMoPutRb12fNYHrOcGYiPzzNWNWup3IpZR9H_MgyJEZdEwArTTGQHMJBX2yo-_VTMPp9zVJ6FLHfcRiaLJMx1CEW1E4uyuLSmfjKciG-fasTn28tqA4QOvuXAOS6sVWXVilA30mPpdiJYSquygCDawoQomJskM5NZy60ywY-qhIzxSuqwwfNsAuI18",
+        title: "Cardio Conditioning Deck",
+        category: "Cardio Machines",
+        span: "md:col-span-1 md:row-span-1",
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrAF0W7DQ_KE3qDOrG5o-Hi6RxyUhMPSFYJX7LfC6rdq8bZRf6wW7twJV5sDD0YyVN1cT5jis2u-TrFquhd8K-Qg3irOfsLnyKvcitjvRxYxjrkBevInqn1AoJdwuQtNwpLVHORMCFN5-K6wFvY-viTe6eT0FUWu1LLD7cCM8qXo9k7hVhkkqqXPw82IRbmVB_igrUdmGhNBgELh91iPp_hy0Yreoqogf6s-dEV3jGEauDSvM8vT",
+        title: "Functional Training Turf",
+        category: "Workout Areas",
+        span: "md:col-span-1 md:row-span-1",
+      },
+      {
+        src: "https://lh3.googleusercontent.com/aida/ALJJyrDWaojxvIkN9SEsiiUUtwXIWWeKKDx6b_xPUZJNdSbHigfwQWUDa9WfHnnLvNtDVPywvNhu1z4r0ydu4IqDyuxfZWFUG3IRl3D_k_cATbKp9VdAUOhT3o6XMGmDmDKPSJg911HkZIhm4j9U-UYib843KUdeBTa7vmqCNNyzmV6yw5hVLRhMWuyWoIdT7vGmwztMIsj7TqwL3sqbfGDtJfdMK2z7lGuh891DxaoexkmB39Y",
+        title: "Training Environment",
+        category: "Fitness Studio",
+        span: "md:col-span-3 md:row-span-1",
+      },
+    ];
+
+    const WHY_CHOOSE_POINTS = [
+      "Modern workout equipment",
+      "Professional and knowledgeable trainers",
+      "Spacious workout environment",
+      "Supportive fitness atmosphere",
+      "Convenient location in Airoli",
+      "Flexible monthly membership packages",
+    ];
+
+    const MEMBERSHIPS = [
+      {
+        title: "Monthly Membership",
+        tag: "Flexible Access",
+        description:
+          "Train on your schedule with full access to our modern strength machines, free weights, and cardio floor.",
+        waText:
+          "Hello FITNESS 1ST GYM! I would like to enquire about your Monthly Membership pricing and timings.",
+        featured: false,
+      },
+      {
+        title: "Fitness Training",
+        tag: "Guided Coaching",
+        description:
+          "Structured workouts with professional trainer guidance to build strength, stamina, and proper lifting form.",
+        waText:
+          "Hello FITNESS 1ST GYM! I am interested in Fitness Training with trainer guidance. Please share details and pricing.",
+        featured: true,
+      },
+      {
+        title: "Weight Loss Journey",
+        tag: "Transformation Focus",
+        description:
+          "Dedicated support for sustainable fat loss, conditioning, and consistent progress at your own pace.",
+        waText:
+          "Hello FITNESS 1ST GYM! I want to start a Weight Loss Journey at your gym. Could you share the package details?",
+        featured: false,
+      },
+    ];
+
+    const REVIEWS = [
+      {
+        quote:
+          "The gym is so good. Must go for Airoli and Rabale residents. Sanjay sir has some exceptional knowledge about the fitness industry.",
+        label: "Airoli & Rabale Member",
+      },
+      {
+        quote:
+          "Environment is good and hygienic and good place to workout, machines and equipment are very good.",
+        label: "Verified Google Review",
+      },
+      {
+        quote:
+          "I have been working out here since a year and it's been a very great experience with professional trainers and updated equipment for all kinds of workout.",
+        label: "1-Year Member",
+      },
+    ];
+
+    function Navbar({ scrolled }) {
+      const [mobileOpen, setMobileOpen] = useState(false);
+
+      return (
+        <header
+          className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${
+            scrolled
+              ? "bg-deep-black/95 border-b border-subtle-border"
+              : "bg-deep-black/85 border-b border-subtle-border/40"
+          }`}
+        >
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+            <a href="#top" className="flex items-center gap-3 group shrink-0">
+              <div className="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-display font-bold text-title-md">
+                F1
+              </div>
+              <div className="flex flex-col">
+                <span
+                  data-design-text-token="title-md"
+                  className="font-display text-title-md text-pure-white uppercase tracking-wider leading-none"
+                >
+                  FITNESS 1ST GYM
+                </span>
+                <span
+                  data-design-text-token="label-sm"
+                  className="font-label text-label-sm text-primary uppercase tracking-widest mt-1 leading-none"
+                >
+                  AIROLI • NAVI MUMBAI
+                </span>
+              </div>
+            </a>
+
+            <nav className="hidden lg:flex items-center gap-gutter-xl" aria-label="Primary navigation">
+              {NAV_LINKS.map((item) => (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className="relative py-1 font-label text-label-lg text-muted-gray hover:text-pure-white uppercase tracking-wider transition-colors group"
+                >
+                  <span data-design-text-token="label-lg">{item.label}</span>
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
+                </a>
+              ))}
+            </nav>
+
+            <div className="hidden md:flex items-center gap-gutter-md shrink-0">
+              <a
+                href={PHONE_TEL}
+                className="inline-flex items-center gap-2 font-label text-label-lg text-pure-white hover:text-primary transition-colors"
+              >
+                <LucideIcon name="phone" className="w-4 h-4 text-primary" />
+                <span data-design-text-token="label-lg" className="tabular-nums">{PHONE_DISPLAY}</span>
+              </a>
+              <a
+                href={`${WHATSAPP_BASE}?text=${DEFAULT_WA_MSG}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-component-id="button-primary"
+                data-component-type="button"
+                data-component-variant="primary"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-electric-lime-hover transition-transform duration-state-change hover:-translate-y-0.5"
+              >
+                <span data-design-text-token="label-lg">Join Now</span>
+              </a>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label={mobileOpen ? "Close menu" : "Open menu"}
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-surface border border-subtle-border text-pure-white hover:border-primary"
+            >
+              <LucideIcon name={mobileOpen ? "x" : "menu"} className="w-5 h-5" />
+            </button>
+          </div>
+
+          <AnimatePresence>
+            {mobileOpen && (
+              <motion.div
+                initial={{ opacity: 0, y: -12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -12 }}
+                transition={{ duration: 0.25, ease: EASE_ATHLETIC }}
+                className="lg:hidden bg-charcoal border-b border-subtle-border px-gutter-md py-gutter-lg"
+              >
+                <div className="flex flex-col gap-gutter-md">
+                  {NAV_LINKS.map((item) => (
+                    <a
+                      key={item.href}
+                      href={item.href}
+                      onClick={() => setMobileOpen(false)}
+                      className="py-2 font-headline text-title-lg text-pure-white hover:text-primary uppercase border-b border-subtle-border/60"
+                    >
+                      {item.label}
+                    </a>
+                  ))}
+                  <a
+                    href={`${WHATSAPP_BASE}?text=${DEFAULT_WA_MSG}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider"
+                  >
+                    <LucideIcon name="message-circle" className="w-5 h-5" />
+                    <span>Enquire on WhatsApp</span>
+                  </a>
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </header>
+      );
+    }
+
+    function HeroSection() {
+      return (
+        <section
+          id="top"
+          className="relative min-h-[680px] lg:min-h-[760px] flex items-center pt-24 pb-20 overflow-hidden bg-deep-black"
+        >
+          {/* Background image with slow cinematic zoom */}
+          <motion.div
+            initial={{ scale: 1.12, opacity: 0.5 }}
+            animate={{ scale: 1, opacity: 1 }}
+            transition={{ duration: 1.6, ease: EASE_ATHLETIC }}
+            className="absolute inset-0 z-0"
+          >
+            <img
+              src="https://lh3.googleusercontent.com/aida/ALJJyrCXfY46XQp9pZmCdG5FH48qpH-bp5PoDc41isMo38LOSeu19subpRpYZJi69PQmTn4D-VKzcIGZ_H_fWVU4KAT9iY43mBBzAeLC2NiOz6AkPrPWNYQx0pTQcX8LcszzVsVBslXPeyAXxbYEOCDyXYnl-kcj7jtzyDOf5VcolG0IKtZVb0vPok4BT7z_-MWitAqHbn9LC22B4UXRRCTbjSEbVjkVPLcl-JU9TKjVDL2pPQY"
+              alt="FITNESS 1ST GYM modern training floor in Airoli, Navi Mumbai"
+              className="w-full h-full object-cover object-center"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-deep-black via-deep-black/80 to-deep-black/45" />
+            <div className="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-deep-black/70" />
+          </motion.div>
+
+          {/* Background Watermark Typography */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none select-none absolute inset-x-0 bottom-12 z-0 flex justify-center overflow-hidden opacity-[0.04]"
+          >
+            <span className="font-display font-bold uppercase tracking-tighter text-pure-white whitespace-nowrap text-[110px] md:text-[200px] leading-none">
+              NO EXCUSES
+            </span>
+          </div>
+
+          {/* Subtle floating decorative accent */}
+          <motion.div
+            animate={{ y: [0, -10, 0] }}
+            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+            className="hidden lg:flex items-center gap-3 absolute right-12 top-36 z-10 px-4 py-2.5 rounded-full bg-charcoal/90 border border-subtle-border"
+          >
+            <span className="w-2.5 h-2.5 rounded-full bg-primary" />
+            <span data-design-text-token="label-sm" className="font-label text-label-sm text-pure-white uppercase tracking-wider">
+              4.9 ★ Google Rated (97 Reviews)
+            </span>
+          </motion.div>
+
+          <div className="relative z-10 max-w-7xl mx-auto px-gutter-md md:px-gutter-lg w-full">
+            <div className="max-w-3xl flex flex-col gap-gutter-lg">
+              <motion.div
+                initial={{ opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, ease: EASE_ATHLETIC }}
+                className="flex flex-wrap items-center gap-3"
+              >
+                <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded bg-surface-elevated border border-subtle-border font-label text-label-sm text-primary uppercase tracking-widest">
+                  <LucideIcon name="map-pin" className="w-3.5 h-3.5" />
+                  <span data-design-text-token="label-sm">AIROLI, NAVI MUMBAI</span>
+                </span>
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-muted-gray uppercase tracking-widest">
+                  FITNESS 1ST GYM
+                </span>
+              </motion.div>
+
+              <motion.h1
+                initial={{ opacity: 0, y: 28 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.65, delay: 0.12, ease: EASE_ATHLETIC }}
+                data-component-id="typography-display"
+                data-component-type="typography"
+                data-component-variant="display"
+                data-design-text-token="display-xl"
+                className="font-display text-display-xl-mobile sm:text-display-lg md:text-display-xl text-pure-white uppercase tracking-tight text-balance"
+              >
+                BUILD YOUR <span className="text-primary">STRONGEST</span> VERSION.
+              </motion.h1>
+
+              <motion.p
+                initial={{ opacity: 0, y: 22 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.65, delay: 0.24, ease: EASE_ATHLETIC }}
+                data-design-text-token="body-lg"
+                className="font-body text-body-lg text-muted-gray max-w-prose text-pretty"
+              >
+                Your fitness journey starts here. Train smarter, push harder, and become stronger with FITNESS 1ST GYM.
+              </motion.p>
+
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.36, ease: EASE_ATHLETIC }}
+                className="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md pt-2"
+              >
+                <a
+                  href={`${WHATSAPP_BASE}?text=${DEFAULT_WA_MSG}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-component-id="button-primary"
+                  data-component-type="button"
+                  data-component-variant="primary"
+                  className="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-electric-lime-hover transition-transform duration-state-change hover:-translate-y-0.5"
+                >
+                  <span data-design-text-token="label-lg">START YOUR FITNESS JOURNEY</span>
+                  <LucideIcon name="arrow-right" className="w-5 h-5" />
+                </a>
+
+                <a
+                  href="#facilities"
+                  data-component-id="button-secondary"
+                  data-component-type="button"
+                  data-component-variant="secondary"
+                  className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded bg-transparent border border-pure-white/40 text-pure-white font-label text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors duration-state-change"
+                >
+                  <span data-design-text-token="label-lg">EXPLORE OUR GYM</span>
+                </a>
+              </motion.div>
+            </div>
+          </div>
+
+          {/* Animated Scroll Indicator */}
+          <motion.a
+            href="#stats"
+            aria-label="Scroll to gym statistics"
+            animate={{ y: [0, 8, 0] }}
+            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+            className="hidden sm:flex flex-col items-center gap-2 absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-muted-gray hover:text-primary transition-colors"
+          >
+            <span data-design-text-token="label-sm" className="font-label text-label-sm uppercase tracking-widest">
+              Scroll
+            </span>
+            <LucideIcon name="chevron-down" className="w-5 h-5 text-primary" />
+          </motion.a>
+        </section>
+      );
+    }
+
+    function StatsSection() {
+      return (
+        <section id="stats" className="bg-charcoal border-y border-subtle-border py-section-sm">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+              <motion.div
+                initial={{ opacity: 1, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.5, ease: EASE_ATHLETIC }}
+                className="p-gutter-lg rounded-lg bg-deep-black border border-subtle-border flex flex-col gap-2"
+              >
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  Google Rating
+                </span>
+                <div className="font-display text-display-lg-mobile md:text-display-lg text-pure-white">
+                  <AnimatedCounter target={4.9} decimals={1} suffix="/5" />
+                </div>
+                <p data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray">
+                  Verified rating from local members
+                </p>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 1, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.5, delay: 0.08, ease: EASE_ATHLETIC }}
+                className="p-gutter-lg rounded-lg bg-deep-black border border-subtle-border flex flex-col gap-2"
+              >
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  Google Reviews
+                </span>
+                <div className="font-display text-display-lg-mobile md:text-display-lg text-pure-white">
+                  <AnimatedCounter target={97} decimals={0} />
+                </div>
+                <p data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray">
+                  Trusted by Airoli &amp; Rabale residents
+                </p>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 1, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.5, delay: 0.16, ease: EASE_ATHLETIC }}
+                className="p-gutter-lg rounded-lg bg-deep-black border border-subtle-border flex flex-col gap-2"
+              >
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  Coaching
+                </span>
+                <div className="font-headline text-headline-lg-mobile md:text-headline-md text-pure-white uppercase">
+                  Professional Trainers
+                </div>
+                <p data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray">
+                  Knowledgeable guidance on form &amp; goals
+                </p>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 1, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.5, delay: 0.24, ease: EASE_ATHLETIC }}
+                className="p-gutter-lg rounded-lg bg-deep-black border border-subtle-border flex flex-col gap-2"
+              >
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  Training Floor
+                </span>
+                <div className="font-headline text-headline-lg-mobile md:text-headline-md text-pure-white uppercase">
+                  Modern Equipment
+                </div>
+                <p data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray">
+                  Updated machines for every workout style
+                </p>
+              </motion.div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function AboutSection() {
+      return (
+        <section id="about" className="py-section-sm md:py-section-lg bg-deep-black">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+              <motion.div
+                initial={{ opacity: 1, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6, ease: EASE_ATHLETIC }}
+                className="lg:col-span-6 flex flex-col gap-gutter-lg"
+              >
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  ABOUT FITNESS 1ST GYM
+                </span>
+
+                <h2
+                  data-design-text-token="display-lg"
+                  className="font-display text-display-lg-mobile md:text-display-lg text-pure-white uppercase tracking-tight text-balance"
+                >
+                  MORE THAN A GYM. IT'S A LIFESTYLE.
+                </h2>
+
+                <p data-design-text-token="body-lg" className="font-body text-body-lg text-muted-gray max-w-prose text-pretty">
+                  At FITNESS 1ST GYM, we believe fitness is more than just lifting weights. It's about building discipline, confidence, and a stronger version of yourself. Experience a motivating workout environment with modern equipment and professional guidance.
+                </p>
+
+                <div className="flex flex-wrap items-center gap-gutter-md pt-2">
+                  <div className="flex items-center gap-3 px-4 py-3 rounded-lg bg-charcoal border border-subtle-border">
+                    <LucideIcon name="star" className="w-5 h-5 text-primary" />
+                    <div className="flex flex-col">
+                      <span data-design-text-token="title-md" className="font-display text-title-md text-pure-white tabular-nums">
+                        4.9 / 5 Google Rating
+                      </span>
+                      <span data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray">
+                        Based on 97 Google Reviews
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 1, scale: 0.98 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.7, ease: EASE_ATHLETIC }}
+                className="lg:col-span-6 relative"
+              >
+                <div className="rounded-lg overflow-hidden border border-subtle-border bg-charcoal">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrDWaojxvIkN9SEsiiUUtwXIWWeKKDx6b_xPUZJNdSbHigfwQWUDa9WfHnnLvNtDVPywvNhu1z4r0ydu4IqDyuxfZWFUG3IRl3D_k_cATbKp9VdAUOhT3o6XMGmDmDKPSJg911HkZIhm4j9U-UYib843KUdeBTa7vmqCNNyzmV6yw5hVLRhMWuyWoIdT7vGmwztMIsj7TqwL3sqbfGDtJfdMK2z7lGuh891DxaoexkmB39Y"
+                    alt="Spacious workout floor inside FITNESS 1ST GYM Airoli"
+                    className="w-full h-80 md:h-[440px] object-cover"
+                  />
+                </div>
+                <div className="mt-4 flex items-center justify-between px-2">
+                  <span data-design-text-token="label-sm" className="font-label text-label-sm text-muted-gray uppercase tracking-widest">
+                    SECTOR 29C • AIROLI
+                  </span>
+                  <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                    STRENGTH • HYGIENE • DISCIPLINE
+                  </span>
+                </div>
+              </motion.div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function FacilitiesSection() {
+      return (
+        <section id="facilities" className="py-section-sm md:py-section-lg bg-charcoal border-t border-subtle-border">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <motion.div
+              initial={{ opacity: 1, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.55, ease: EASE_ATHLETIC }}
+              className="max-w-2xl mb-12 flex flex-col gap-3"
+            >
+              <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                FACILITIES &amp; FEATURES
+              </span>
+              <h2
+                data-design-text-token="display-lg"
+                className="font-display text-display-lg-mobile md:text-display-lg text-pure-white uppercase tracking-tight"
+              >
+                BUILT FOR REAL PROGRESS.
+              </h2>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+              {FACILITIES.map((item, idx) => (
+                <motion.article
+                  key={item.title}
+                  initial={{ opacity: 1, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  transition={{ duration: 0.5, delay: idx * 0.06, ease: EASE_ATHLETIC }}
+                  whileHover={{ y: -4 }}
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  className="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-deep-black border border-subtle-border hover:border-primary/70 transition-colors duration-state-change"
+                >
+                  <div className="flex flex-col gap-gutter-md">
+                    <header className="flex items-center justify-between gap-4">
+                      <div className="w-12 h-12 rounded bg-surface-elevated border border-subtle-border flex items-center justify-center text-primary">
+                        <LucideIcon name={item.icon} className="w-6 h-6" />
+                      </div>
+                      <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-wider">
+                        {item.tag}
+                      </span>
+                    </header>
+                    <div className="flex flex-col gap-2">
+                      <h3 data-design-text-token="title-lg" className="font-headline text-title-lg text-pure-white uppercase">
+                        {item.title}
+                      </h3>
+                      <p data-design-text-token="body-md" className="font-body text-body-md text-muted-gray">
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                </motion.article>
+              ))}
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function GallerySection({ onSelectImage }) {
+      return (
+        <section id="gallery" className="py-section-sm md:py-section-lg bg-deep-black border-t border-subtle-border">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <motion.div
+              initial={{ opacity: 1, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.55, ease: EASE_ATHLETIC }}
+              className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12"
+            >
+              <div className="flex flex-col gap-3">
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  GYM GALLERY
+                </span>
+                <h2
+                  data-design-text-token="display-lg"
+                  className="font-display text-display-lg-mobile md:text-display-lg text-pure-white uppercase tracking-tight"
+                >
+                  THE SPACE. THE ENERGY. THE RESULTS.
+                </h2>
+              </div>
+              <p data-design-text-token="body-md" className="font-body text-body-md text-muted-gray max-w-sm">
+                Explore our training zones, strength equipment, cardio floor, and functional turf. Click any photo to expand.
+              </p>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-md auto-rows-[240px]">
+              {GALLERY_ITEMS.map((item, idx) => (
+                <motion.button
+                  key={item.title}
+                  type="button"
+                  onClick={() => onSelectImage(item)}
+                  initial={{ opacity: 1, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  transition={{ duration: 0.5, delay: idx * 0.06, ease: EASE_ATHLETIC }}
+                  className={`group relative overflow-hidden rounded-lg border border-subtle-border bg-charcoal text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${item.span}`}
+                >
+                  <img
+                    src={item.src}
+                    alt={`${item.title} — ${item.category} at FITNESS 1ST GYM`}
+                    className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-deep-black/90 via-deep-black/20 to-transparent" />
+                  <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-2">
+                    <div className="flex flex-col gap-1">
+                      <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-wider">
+                        {item.category}
+                      </span>
+                      <span data-design-text-token="title-md" className="font-headline text-title-md text-pure-white uppercase">
+                        {item.title}
+                      </span>
+                    </div>
+                    <span className="w-9 h-9 rounded-full bg-deep-black/80 border border-subtle-border flex items-center justify-center text-pure-white group-hover:border-primary group-hover:text-primary transition-colors">
+                      <LucideIcon name="maximize-2" className="w-4 h-4" />
+                    </span>
+                  </div>
+                </motion.button>
+              ))}
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function WhyChooseUsSection() {
+      return (
+        <section className="py-section-sm md:py-section-lg bg-charcoal border-t border-subtle-border">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+              <motion.div
+                initial={{ opacity: 1, x: -16 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6, ease: EASE_ATHLETIC }}
+                className="lg:col-span-6 order-2 lg:order-1"
+              >
+                <div className="rounded-lg overflow-hidden border border-subtle-border bg-deep-black">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrC_3xIprWZ284ZJj1NvyOFYSKuh8Emh1w3sDA_od1sJf_JMigfZl-GOCC977M0TDypq3W6uBUw9n9Cn-FzE08HGzPJxH2ud2gXPbwhVN_P_O6hKybnLHSWcqkVZ-Wccb8CdsB0jvNxV3haHYDrW4X0Y77jVvoZ2EUcr796aHmilUN9nZWtvux1wWyJEBYEuZQ5oKQhbrG1ewsNXnT8htSFDj-WfQE_nNWUxE6mqpUZEQRqk0cj8Sg"
+                    alt="Personal trainer guiding a member at FITNESS 1ST GYM"
+                    className="w-full h-80 md:h-[460px] object-cover"
+                  />
+                </div>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 1, x: 16 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.6, ease: EASE_ATHLETIC }}
+                className="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-gutter-lg"
+              >
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  WHY CHOOSE US
+                </span>
+                <h2
+                  data-design-text-token="display-lg"
+                  className="font-display text-display-lg-mobile md:text-display-lg text-pure-white uppercase tracking-tight"
+                >
+                  YOUR GOALS. OUR COMMITMENT.
+                </h2>
+
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  {WHY_CHOOSE_POINTS.map((point, idx) => (
+                    <motion.li
+                      key={point}
+                      initial={{ opacity: 1, y: 12 }}
+                      whileInView={{ opacity: 1, y: 0 }}
+                      viewport={{ once: true, amount: 0.2 }}
+                      transition={{ duration: 0.4, delay: idx * 0.05, ease: EASE_ATHLETIC }}
+                      className="flex items-start gap-3 p-4 rounded-lg bg-deep-black border border-subtle-border"
+                    >
+                      <span className="mt-0.5 text-primary">
+                        <LucideIcon name="check-circle-2" className="w-5 h-5" />
+                      </span>
+                      <span data-design-text-token="body-md" className="font-body text-body-md text-pure-white">
+                        {point}
+                      </span>
+                    </motion.li>
+                  ))}
+                </ul>
+              </motion.div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function MembershipSection() {
+      return (
+        <section id="membership" className="py-section-sm md:py-section-lg bg-deep-black border-t border-subtle-border">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <motion.div
+              initial={{ opacity: 1, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.55, ease: EASE_ATHLETIC }}
+              className="max-w-2xl mb-12 flex flex-col gap-3"
+            >
+              <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                MEMBERSHIP &amp; PROGRAMS
+              </span>
+              <h2
+                data-design-text-token="display-lg"
+                className="font-display text-display-lg-mobile md:text-display-lg text-pure-white uppercase tracking-tight"
+              >
+                INVEST IN YOUR STRONGER SELF.
+              </h2>
+              <p data-design-text-token="body-lg" className="font-body text-body-lg text-muted-gray">
+                Take the first step towards a healthier, stronger, and more confident you.
+              </p>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              {MEMBERSHIPS.map((plan, idx) => (
+                <motion.article
+                  key={plan.title}
+                  initial={{ opacity: 1, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  transition={{ duration: 0.5, delay: idx * 0.08, ease: EASE_ATHLETIC }}
+                  whileHover={{ y: -4 }}
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  className={`h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg border transition-colors duration-state-change ${
+                    plan.featured
+                      ? "bg-surface-elevated border-primary"
+                      : "bg-charcoal border-subtle-border hover:border-primary/70"
+                  }`}
+                >
+                  <div className="flex flex-col gap-gutter-md">
+                    <header className="flex flex-col gap-2">
+                      <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                        {plan.tag}
+                      </span>
+                      <h3 data-design-text-token="headline-md" className="font-headline text-headline-md text-pure-white uppercase">
+                        {plan.title}
+                      </h3>
+                    </header>
+                    <p data-design-text-token="body-md" className="font-body text-body-md text-muted-gray">
+                      {plan.description}
+                    </p>
+                  </div>
+
+                  <footer className="pt-gutter-md border-t border-subtle-border flex flex-col gap-gutter-md">
+                    <div className="flex items-center justify-between">
+                      <span data-design-text-token="label-lg" className="font-label text-label-lg text-primary uppercase tracking-wider">
+                        CONTACT FOR PRICING
+                      </span>
+                    </div>
+                    <a
+                      href={`${WHATSAPP_BASE}?text=${encodeURIComponent(plan.waText)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-electric-lime-hover transition-colors duration-state-change"
+                    >
+                      <LucideIcon name="message-circle" className="w-4 h-4" />
+                      <span data-design-text-token="label-lg">Enquire on WhatsApp</span>
+                    </a>
+                  </footer>
+                </motion.article>
+              ))}
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function ReviewsSection() {
+      return (
+        <section id="reviews" className="py-section-sm md:py-section-lg bg-charcoal border-t border-subtle-border">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <motion.div
+              initial={{ opacity: 1, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.55, ease: EASE_ATHLETIC }}
+              className="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-12"
+            >
+              <div className="flex flex-col gap-3">
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  GOOGLE REVIEWS
+                </span>
+                <h2
+                  data-design-text-token="display-lg"
+                  className="font-display text-display-lg-mobile md:text-display-lg text-pure-white uppercase tracking-tight"
+                >
+                  TRUSTED BY AIROLI.
+                </h2>
+              </div>
+
+              <div className="flex items-center gap-4 px-5 py-4 rounded-lg bg-deep-black border border-subtle-border">
+                <div className="flex flex-col">
+                  <div className="flex items-center gap-2">
+                    <span data-design-text-token="headline-md" className="font-display text-headline-md text-pure-white tabular-nums">
+                      4.9/5
+                    </span>
+                    <div className="flex items-center gap-1 text-primary">
+                      {[1, 2, 3, 4, 5].map((s) => (
+                        <LucideIcon key={s} name="star" className="w-4 h-4" />
+                      ))}
+                    </div>
+                  </div>
+                  <span data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray tabular-nums">
+                    Total Reviews: 97 on Google
+                  </span>
+                </div>
+              </div>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch mb-10">
+              {REVIEWS.map((review, idx) => (
+                <motion.article
+                  key={idx}
+                  initial={{ opacity: 1, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.15 }}
+                  transition={{ duration: 0.5, delay: idx * 0.08, ease: EASE_ATHLETIC }}
+                  whileHover={{ y: -3 }}
+                  className="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-deep-black border border-subtle-border hover:border-primary/60 transition-colors"
+                >
+                  <div className="flex flex-col gap-gutter-md">
+                    <div className="flex items-center gap-1 text-primary">
+                      {[1, 2, 3, 4, 5].map((s) => (
+                        <LucideIcon key={s} name="star" className="w-4 h-4" />
+                      ))}
+                    </div>
+                    <p data-design-text-token="body-md" className="font-body text-body-md text-pure-white leading-relaxed">
+                      "{review.quote}"
+                    </p>
+                  </div>
+                  <footer className="pt-4 border-t border-subtle-border flex items-center justify-between">
+                    <span data-design-text-token="label-sm" className="font-label text-label-sm text-muted-gray uppercase">
+                      {review.label}
+                    </span>
+                    <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase">
+                      Google
+                    </span>
+                  </footer>
+                </motion.article>
+              ))}
+            </div>
+
+            <div className="flex justify-center">
+              <a
+                href={MAPS_DIRECTIONS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-transparent border border-pure-white/40 text-pure-white font-label text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors"
+              >
+                <span data-design-text-token="label-lg">VIEW GOOGLE REVIEWS</span>
+                <LucideIcon name="external-link" className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function LocationSection() {
+      return (
+        <section id="location" className="py-section-sm md:py-section-lg bg-deep-black border-t border-subtle-border">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <motion.div
+              initial={{ opacity: 1, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.55, ease: EASE_ATHLETIC }}
+              className="max-w-2xl mb-12 flex flex-col gap-3"
+            >
+              <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                VISIT THE GYM
+              </span>
+              <h2
+                data-design-text-token="display-lg"
+                className="font-display text-display-lg-mobile md:text-display-lg text-pure-white uppercase tracking-tight"
+              >
+                FIND YOUR FITNESS DESTINATION.
+              </h2>
+            </motion.div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+              <motion.div
+                initial={{ opacity: 1, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.55, ease: EASE_ATHLETIC }}
+                className="lg:col-span-5 p-gutter-lg rounded-lg bg-charcoal border border-subtle-border flex flex-col justify-between gap-gutter-lg"
+              >
+                <div className="flex flex-col gap-gutter-lg">
+                  <div>
+                    <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                      Business Name
+                    </span>
+                    <h3 data-design-text-token="headline-md" className="font-headline text-headline-md text-pure-white uppercase mt-1">
+                      FITNESS 1ST GYM
+                    </h3>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <span className="mt-1 text-primary">
+                      <LucideIcon name="map-pin" className="w-5 h-5" />
+                    </span>
+                    <div className="flex flex-col gap-1">
+                      <span data-design-text-token="label-sm" className="font-label text-label-sm text-muted-gray uppercase">
+                        Address
+                      </span>
+                      <p data-design-text-token="body-md" className="font-body text-body-md text-pure-white">
+                        Shop No. 1, Yashodeep Heights, Sector 29C, Amrut Dham, Gothivali Village, Sector 30, Airoli, Navi Mumbai, Maharashtra 400701.
+                      </p>
+                      <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary mt-1">
+                        Plus Code: 4XRW+MF, Navi Mumbai, Maharashtra
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <span className="mt-1 text-primary">
+                      <LucideIcon name="phone" className="w-5 h-5" />
+                    </span>
+                    <div className="flex flex-col gap-1">
+                      <span data-design-text-token="label-sm" className="font-label text-label-sm text-muted-gray uppercase">
+                        Phone
+                      </span>
+                      <a
+                        href={PHONE_TEL}
+                        data-design-text-token="title-lg"
+                        className="font-display text-title-lg text-pure-white hover:text-primary transition-colors tabular-nums"
+                      >
+                        {PHONE_DISPLAY}
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex flex-col gap-3 pt-4 border-t border-subtle-border">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <a
+                      href={PHONE_TEL}
+                      className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded bg-surface-elevated border border-subtle-border text-pure-white font-label text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors"
+                    >
+                      <LucideIcon name="phone-call" className="w-4 h-4 text-primary" />
+                      <span data-design-text-token="label-lg">Call Now</span>
+                    </a>
+                    <a
+                      href={`${WHATSAPP_BASE}?text=${DEFAULT_WA_MSG}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider hover:bg-electric-lime-hover transition-colors"
+                    >
+                      <LucideIcon name="message-circle" className="w-4 h-4" />
+                      <span data-design-text-token="label-lg">WhatsApp</span>
+                    </a>
+                  </div>
+                  <a
+                    href={MAPS_DIRECTIONS_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded bg-transparent border border-pure-white/30 text-pure-white font-label text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors"
+                  >
+                    <LucideIcon name="navigation" className="w-4 h-4 text-primary" />
+                    <span data-design-text-token="label-lg">Get Directions</span>
+                  </a>
+                </div>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 1, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.55, delay: 0.1, ease: EASE_ATHLETIC }}
+                className="lg:col-span-7 rounded-lg overflow-hidden border border-subtle-border bg-charcoal min-h-[380px]"
+              >
+                <iframe
+                  title="FITNESS 1ST GYM Airoli Navi Mumbai Location Map"
+                  src="https://maps.google.com/maps?q=FITNESS%201ST%20GYM%20Yashodeep%20Heights%20Sector%2029C%20Airoli%20Navi%20Mumbai%20400701&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                  className="w-full h-full min-h-[380px] border-0 grayscale contrast-125"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </motion.div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function FooterSection() {
+      const scrollToTop = () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+
+      return (
+        <footer className="bg-charcoal border-t border-subtle-border pt-14 pb-24 md:pb-12">
+          <div className="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-12 border-b border-subtle-border">
+              <div className="md:col-span-5 flex flex-col gap-4">
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-display font-bold text-title-md">
+                    F1
+                  </div>
+                  <span data-design-text-token="headline-md" className="font-display text-headline-md text-pure-white uppercase">
+                    FITNESS 1ST GYM
+                  </span>
+                </div>
+                <p data-design-text-token="body-lg" className="font-body text-body-lg text-primary">
+                  "Stronger Every Day. Better Every Rep."
+                </p>
+                <p data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray max-w-sm">
+                  Shop No. 1, Yashodeep Heights, Sector 29C, Amrut Dham, Gothivali Village, Sector 30, Airoli, Navi Mumbai, Maharashtra 400701.
+                </p>
+              </div>
+
+              <div className="md:col-span-4 flex flex-col gap-3">
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  Quick Navigation
+                </span>
+                <div className="grid grid-cols-2 gap-2">
+                  {NAV_LINKS.map((link) => (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      className="font-body text-body-sm text-muted-gray hover:text-pure-white transition-colors py-1"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+
+              <div className="md:col-span-3 flex flex-col gap-3">
+                <span data-design-text-token="label-sm" className="font-label text-label-sm text-primary uppercase tracking-widest">
+                  Connect
+                </span>
+                <a
+                  href={PHONE_TEL}
+                  className="inline-flex items-center gap-2 font-body text-body-md text-pure-white hover:text-primary transition-colors tabular-nums"
+                >
+                  <LucideIcon name="phone" className="w-4 h-4 text-primary" />
+                  <span>{PHONE_DISPLAY}</span>
+                </a>
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 font-body text-body-sm text-muted-gray hover:text-pure-white transition-colors"
+                >
+                  <LucideIcon name="instagram" className="w-4 h-4 text-primary" />
+                  <span>@fitness1stgym (Instagram)</span>
+                </a>
+              </div>
+            </div>
+
+            <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <p data-design-text-token="body-sm" className="font-body text-body-sm text-muted-gray">
+                © 2026 FITNESS 1ST GYM. All Rights Reserved.
+              </p>
+              <button
+                type="button"
+                onClick={scrollToTop}
+                data-component-id="button-icon"
+                data-component-type="button"
+                data-component-variant="icon"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-deep-black border border-subtle-border text-pure-white font-label text-label-sm uppercase tracking-wider hover:border-primary hover:text-primary transition-colors"
+              >
+                <span>Back to Top</span>
+                <LucideIcon name="arrow-up" className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        </footer>
+      );
+    }
+
+    function LightboxModal({ item, onClose }) {
+      if (!item) return null;
+      return (
+        <AnimatePresence>
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={onClose}
+            className="fixed inset-0 z-50 bg-deep-black/90 flex items-center justify-center p-gutter-md"
+          >
+            <motion.div
+              initial={{ scale: 0.94, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.94, opacity: 0 }}
+              transition={{ duration: 0.25, ease: EASE_ATHLETIC }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative max-w-4xl w-full rounded-lg overflow-hidden bg-charcoal border border-subtle-border"
+            >
+              <button
+                type="button"
+                onClick={onClose}
+                aria-label="Close lightbox"
+                className="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-deep-black/90 border border-subtle-border text-pure-white hover:border-primary hover:text-primary flex items-center justify-center"
+              >
+                <LucideIcon name="x" className="w-5 h-5" />
+              </button>
+              <img
+                src={item.src}
+                alt={item.title}
+                className="w-full max-h-[75vh] object-contain bg-deep-black"
+              />
+              <div className="p-gutter-md flex items-center justify-between border-t border-subtle-border">
+                <div>
+                  <span className="font-label text-label-sm text-primary uppercase tracking-wider block">
+                    {item.category}
+                  </span>
+                  <h3 className="font-headline text-title-lg text-pure-white uppercase">
+                    {item.title}
+                  </h3>
+                </div>
+              </div>
+            </motion.div>
+          </motion.div>
+        </AnimatePresence>
+      );
+    }
+
+    function App() {
+      const [scrolled, setScrolled] = useState(false);
+      const [lightboxItem, setLightboxItem] = useState(null);
+
+      useEffect(() => {
+        const onScroll = () => setScrolled(window.scrollY > 40);
+        window.addEventListener("scroll", onScroll, { passive: true });
+        return () => window.removeEventListener("scroll", onScroll);
+      }, []);
+
+      return (
+        <MotionConfig reducedMotion="user">
+          <div className="w-full flex flex-col bg-deep-black text-pure-white">
+            <Navbar scrolled={scrolled} />
+            <main className="flex-1">
+              <HeroSection />
+              <StatsSection />
+              <AboutSection />
+              <FacilitiesSection />
+              <GallerySection onSelectImage={setLightboxItem} />
+              <WhyChooseUsSection />
+              <MembershipSection />
+              <ReviewsSection />
+              <LocationSection />
+            </main>
+            <FooterSection />
+
+            {/* Floating WhatsApp CTA (Desktop/Tablet) */}
+            <motion.a
+              href={`${WHATSAPP_BASE}?text=${DEFAULT_WA_MSG}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Chat on WhatsApp with FITNESS 1ST GYM"
+              initial={{ scale: 0.8, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{ delay: 0.8, duration: 0.4, ease: EASE_ATHLETIC }}
+              whileHover={{ scale: 1.06 }}
+              whileTap={{ scale: 0.96 }}
+              className="hidden md:inline-flex fixed bottom-6 right-6 z-40 items-center gap-2.5 px-5 py-3.5 rounded-full bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider shadow-lg"
+            >
+              <LucideIcon name="message-circle" className="w-5 h-5" />
+              <span>WhatsApp</span>
+            </motion.a>
+
+            {/* Mobile Sticky Bottom Action Bar */}
+            <div className="md:hidden fixed bottom-0 inset-x-0 z-40 bg-charcoal/95 border-t border-subtle-border px-gutter-md py-3 grid grid-cols-2 gap-3">
+              <a
+                href={PHONE_TEL}
+                className="inline-flex items-center justify-center gap-2 py-3 rounded bg-surface-elevated border border-subtle-border text-pure-white font-label text-label-lg uppercase tracking-wider"
+              >
+                <LucideIcon name="phone" className="w-4 h-4 text-primary" />
+                <span>CALL</span>
+              </a>
+              <a
+                href={`${WHATSAPP_BASE}?text=${DEFAULT_WA_MSG}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 py-3 rounded bg-primary text-on-primary font-label text-label-lg uppercase tracking-wider"
+              >
+                <LucideIcon name="message-circle" className="w-4 h-4" />
+                <span>WHATSAPP</span>
+              </a>
+            </div>
+
+            <LightboxModal item={lightboxItem} onClose={() => setLightboxItem(null)} />
+          </div>
+        </MotionConfig>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(<App />);
+  </script>
+
+
+</body></html>

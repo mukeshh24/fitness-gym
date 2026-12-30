@@ -1,0 +1,6 @@
+{
+  "name": "FITNESS 1ST GYM",
+  "description": "FITNESS 1ST GYM in Airoli, Navi Mumbai. Build your strongest version with modern equipment, professional trainers, spacious workout floors, and flexible memberships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
